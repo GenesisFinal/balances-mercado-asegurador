@@ -1,5 +1,5 @@
 {
-  "validated_at": "2026-12-08T02:40:09Z",
+  "validated_at": "2026-12-15T10:23:31Z",
   "passed": true,
   "failures": [],
   "global": {
@@ -439,12 +439,12 @@
   ],
   "ssn_extras": {
     "present": true,
-    "generated_at": "2026-12-08T02:39:52Z",
+    "generated_at": "2026-12-15T10:22:56Z",
     "missing": [],
     "stale_sources": [],
     "tasa_testigo_rv_latest": "Nov 2026",
-    "prod_mensual_latest": "Sep 2026",
-    "retiro_est_latest": "Jun 2026",
+    "prod_mensual_latest": "Oct 2026",
+    "retiro_est_latest": "Sep 2026",
     "canales_venta_latest": 2025,
     "polizas_sin_prim_latest": "2º Trim. 2026 (Jun 2026)"
   }
