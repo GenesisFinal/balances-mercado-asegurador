@@ -1,5 +1,5 @@
 {
-  "validated_at": "2026-12-15T10:23:31Z",
+  "validated_at": "2026-12-20T03:20:25Z",
   "passed": true,
   "failures": [],
   "global": {
@@ -12,7 +12,7 @@
     "max_descuadre_gq_emit_miles": 0.0,
     "max_descuadre_gq_rt_miles": 0.0,
     "max_descuadre_srq_rq_miles": 0.02,
-    "max_descuadre_srq_prq_miles": 0.068,
+    "max_descuadre_srq_prq_miles": 0.067,
     "max_descuadre_pr_subq_miles": 0.0,
     "ipc_ratio_2026_3_vs_2025_3": 1.333549,
     "ipc_pdf_esperado": 1.333549,
@@ -81,7 +81,7 @@
   "looker_totals": [
     {
       "segmento": "AP",
-      "tot_2026_3_pesos": 145994326915,
+      "tot_2026_3_pesos": 146077185886,
       "tot_2025_3_pesos": 103157722729,
       "ls_2026_3_pesos": 11338302012,
       "max_diff_pesos": 0.0,
@@ -97,7 +97,7 @@
     },
     {
       "segmento": "VIDA_COL",
-      "tot_2026_3_pesos": 326379220532,
+      "tot_2026_3_pesos": 331645902426,
       "tot_2025_3_pesos": 253320349917,
       "ls_2026_3_pesos": 5515405265,
       "max_diff_pesos": 0.0,
@@ -356,19 +356,19 @@
       "grupo": "Grupo Sancor"
     },
     {
-      "n_cias": 185,
+      "n_cias": 186,
       "has_madre": false,
-      "res_ej_bruto_m": -344062.75,
+      "res_ej_bruto_m": -336106.79,
       "elim_vpp_re_m": 55214.67,
-      "res_ej_consol_m": -288848.08,
+      "res_ej_consol_m": -280892.12,
       "part_terc_re_m": 0.0,
-      "res_ej_madre_m": -288848.08,
-      "pn_bruto_m": 12430622.6,
+      "res_ej_madre_m": -280892.12,
+      "pn_bruto_m": 12550880.78,
       "elim_vpp_pn_m": -786341.92,
-      "pn_consol_m": 11644280.68,
+      "pn_consol_m": 11764538.86,
       "part_terc_pn_m": 0.0,
-      "pn_madre_m": 11644280.68,
-      "inv_consol_m": 25181111.07,
+      "pn_madre_m": 11764538.86,
+      "inv_consol_m": 25195752.89,
       "parent_cap_ok": true,
       "diff_bg_miles": 0.0,
       "diff_er_miles": 0.0,
@@ -380,23 +380,23 @@
   "gran_ramos_latest": [
     {
       "gran_ramo": "Patrimoniales",
-      "n_cias": 122,
-      "emit_sd_m": 4268672.62,
-      "res_tec_m": -109627.86,
+      "n_cias": 123,
+      "emit_sd_m": 4269342.7,
+      "res_tec_m": -110414.36,
       "ok": true
     },
     {
       "gran_ramo": "ART",
-      "n_cias": 27,
-      "emit_sd_m": 1948669.85,
-      "res_tec_m": -170790.96,
+      "n_cias": 28,
+      "emit_sd_m": 1973859.09,
+      "res_tec_m": -159209.22,
       "ok": true
     },
     {
       "gran_ramo": "Personas",
-      "n_cias": 122,
-      "emit_sd_m": 1129885.51,
-      "res_tec_m": 412927.61,
+      "n_cias": 123,
+      "emit_sd_m": 1135235.05,
+      "res_tec_m": 416090.63,
       "ok": true
     },
     {
@@ -410,23 +410,23 @@
   "gran_ramos_2026_3": [
     {
       "gran_ramo": "Patrimoniales",
-      "n_cias": 122,
-      "emit_sd_m": 4268672.62,
-      "res_tec_m": -109627.86,
+      "n_cias": 123,
+      "emit_sd_m": 4269342.7,
+      "res_tec_m": -110414.36,
       "ok": true
     },
     {
       "gran_ramo": "ART",
-      "n_cias": 27,
-      "emit_sd_m": 1948669.85,
-      "res_tec_m": -170790.96,
+      "n_cias": 28,
+      "emit_sd_m": 1973859.09,
+      "res_tec_m": -159209.22,
       "ok": true
     },
     {
       "gran_ramo": "Personas",
-      "n_cias": 122,
-      "emit_sd_m": 1129885.51,
-      "res_tec_m": 412927.61,
+      "n_cias": 123,
+      "emit_sd_m": 1135235.05,
+      "res_tec_m": 416090.63,
       "ok": true
     },
     {
@@ -439,7 +439,7 @@
   ],
   "ssn_extras": {
     "present": true,
-    "generated_at": "2026-12-15T10:22:56Z",
+    "generated_at": "2026-12-20T03:17:55Z",
     "missing": [],
     "stale_sources": [],
     "tasa_testigo_rv_latest": "Nov 2026",

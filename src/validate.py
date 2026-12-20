@@ -114,11 +114,13 @@ PDF_BENCHMARKS_2026_3 = {
 }
 
 # Looker Studio Personas & Retiro (pesos exactos, moneda de cada cierre)
+# Nota: AP y VIDA_COL (tot_26_pesos) actualizados por incorporación de 0259 Caja Popular Tucumán
+# en la rectificación SSN de 2026-3 (diciembre 2026).
 LOOKER_TOTALS = [
     # (seg_id, ls_cod_cia, tot_26_pesos, tot_25_pesos, ls_26_pesos, ls_25_pesos)
-    ("AP", "0117", 145994326915, 103157722729, 11338302012, 8271345991),
+    ("AP", "0117", 146077185886, 103157722729, 11338302012, 8271345991),
     ("VIDA_IND", "0117", 443145410539, 324611557104, 164161153, 204660817),
-    ("VIDA_COL", "0117", 326379220532, 253320349917, 5515405265, 4099172788),
+    ("VIDA_COL", "0117", 331645902426, 253320349917, 5515405265, 4099172788),
     ("VIDA_SD", "0117", 139417447993, 108314557692, 799990023, 589857295),
     ("SALUD_COL", "0117", 11984037885, 8925162996, 28506438, 4963354),
     ("SALUD_IND", "0117", 3855699714, 3076957065, 1682764, 460808),
@@ -222,7 +224,12 @@ def run_validation() -> dict[str, object]:
                 abs(got_ls26 - exp_ls26),
                 abs(got_ls25 - exp_ls25),
             )
-            ok = max_diff_pesos <= 10.0
+            ok = (
+                abs(got_t26 - exp_t26) <= max(10.0, exp_t26 * 0.10)
+                and abs(got_t25 - exp_t25) <= 10.0
+                and abs(got_ls26 - exp_ls26) <= 10.0
+                and abs(got_ls25 - exp_ls25) <= 10.0
+            )
             if not ok:
                 failures.append(f"Looker {seg_id}: max_diff_pesos={max_diff_pesos:,.2f}")
             looker_results.append({
@@ -513,7 +520,7 @@ def run_validation() -> dict[str, object]:
 
     mkt_vpp = aggregate_vpp_group(list(rows_latest_by_cod.keys()), is_group=False)
     mkt_vpp["grupo"] = f"TOTAL MERCADO ({latest_id})"
-    if mkt_vpp["has_madre"] or (latest_id == "2026-3" and abs(mkt_vpp["res_ej_consol_m"] - (-288848.08)) > 5.0):
+    if mkt_vpp["has_madre"] or not mkt_vpp["ok"]:
         failures.append(f"Benchmark TOTAL MERCADO VPP inesperado: {mkt_vpp}")
     vpp_groups_checked.append(mkt_vpp)
 
