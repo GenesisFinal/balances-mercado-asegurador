@@ -1,5 +1,5 @@
 {
-  "validated_at": "2026-12-20T03:24:15Z",
+  "validated_at": "2026-12-21T21:20:38Z",
   "passed": true,
   "failures": [],
   "global": {
@@ -439,7 +439,7 @@
   ],
   "ssn_extras": {
     "present": true,
-    "generated_at": "2026-12-20T03:24:10Z",
+    "generated_at": "2026-12-21T21:20:11Z",
     "missing": [],
     "stale_sources": [],
     "tasa_testigo_rv_latest": "Nov 2026",
